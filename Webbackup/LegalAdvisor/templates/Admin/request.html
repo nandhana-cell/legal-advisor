@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table width="713" border="1">
+    <tr>
+      <th width="57" height="30" scope="row">date</th>
+      <td width="49">status</td>
+      <td width="40">case_type</td>
+      <td width="57">description</td>
+      <td width="53">date </td>
+      <td width="64">status</td>
+      <td width="55">name</td>
+      <td width="56">email</td>
+      <td width="87">phone</td>
+      <td width="52">qualification</td>
+      <td width="73">experience</td>
+      <td width="73">status</td>
+    </tr>
+      {%  for i in data %}
+    <tr>
+      <th scope="row">&nbsp;</th>
+      <td>&nbsp;</td>
+      <td>{{ i.CASE.case_type }}</td>
+      <td>{{ i.CASE.description }}</td>
+      <td>{{ i.CASE.date }}</td>
+      <td>{{ i.CASE.status }}</td>
+      <td>{{ i.ADVOCATE.name }}</td>
+      <td>{{ i.ADVOCATE.email }}</td>
+      <td>{{ i.ADVOCATE.phone }} </td>
+      <td>{{ i.ADVOCATE.qualification }}</td>
+      <td>{{ i.ADVOCATE.experience}}</td>
+      <td>{{ i.ADVOCATE.status }}</td>
+    </tr>
+      {% endfor %}
+  </table>
+</form>
+</body>
+</html>

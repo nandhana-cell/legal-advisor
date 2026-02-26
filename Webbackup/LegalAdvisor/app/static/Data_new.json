@@ -1,0 +1,631 @@
+ {
+    "ourIntents": [
+
+
+              {"tag": "greeting",
+              "patterns": [ "Hi", "Hello", "Hey"],
+              "responses": ["Hi there", "Hello", "Hi :)"]
+             },
+              {"tag": "goodbye",
+              "patterns": [ "bye", "later"],
+              "responses": ["Bye", "take care"]
+             },
+
+            {
+               "tag": "accident",
+               "patterns": [
+                   "What should a driver do after an accident?"
+               ],
+               "responses": [
+                   "According to Sections 132 and 134 of the Motor Vehicles Act, 1988, a driver involved in an accident must stop the vehicle immediately, assist any injured persons by providing medical aid, and take them to the nearest hospital if necessary. The driver is also required to report the accident to the nearest police station and provide necessary details such as their name, address, and vehicle registration number. Failure to fulfill these duties may result in legal consequences, including fines or imprisonment."
+               ],
+               "context": [
+                   ""
+               ]
+           },
+
+           {
+               "tag": "hit and run",
+               "patterns": [
+                   "What if the driver runs away from the accident scene?"
+               ],
+               "responses": [
+                   "Fleeing from the scene of an accident is a serious offense under Indian law. Section 161 of the Motor Vehicles Act, 1988 states that in hit-and-run cases, where the driver does not stop or report the accident, the government provides compensation through the Solatium Fund, with ₹2,00,000 for death and ₹50,000 for grievous injuries. Additionally, the driver can face criminal charges under Section 279 of the IPC for rash and negligent driving. If the accident results in death, the driver may also be charged under Section 304A of the IPC, which can lead to imprisonment for up to two years."
+               ],
+               "context": [
+                   ""
+               ]
+           },
+
+           {
+               "tag": "negligent driving",
+               "patterns": [
+                   "What are the penalties for rash or negligent driving?"
+               ],
+               "responses": [
+                   "Rash or negligent driving is a punishable offense under both the Motor Vehicles Act and the Indian Penal Code. Section 279 of the IPC prescribes up to six months of imprisonment or a fine for driving dangerously on public roads. If an accident caused by negligent driving leads to death, Section 304A of the IPC applies, with a penalty of up to two years of imprisonment or a fine. If the accident results in injuries, Section 337 (for minor injuries) and Section 338 (for grievous injuries) impose fines or imprisonment depending on the severity of the case. Additionally, under the Motor Vehicles (Amendment) Act, 2019, offenses such as drunk driving can attract a fine of ₹10,000 and/or imprisonment of up to six months. Driving without a valid license can result in a fine of ₹5,000, while dangerous driving can lead to a fine between ₹1,000 and ₹5,000 or imprisonment."
+               ],
+               "context": [
+                   ""
+               ]
+           },
+
+           {
+               "tag": "compensation",
+               "patterns": ["Can accident victims get compensation?"],
+               "responses": [
+                   "Yes, accident victims in India can claim compensation through multiple channels. The Motor Accident Claims Tribunal (MACT) allows victims or their families to seek compensation for injuries, death, or property damage. If the accident involves a vehicle with valid insurance, compensation is covered under third-party insurance. In cases where the driver flees and remains unidentified, the government provides compensation under Section 161 of the Motor Vehicles Act through the Solatium Fund. Additionally, Section 140 of the Motor Vehicles Act provides for no-fault liability, meaning that compensation can be claimed without the need to prove who was at fault. If you need help filing a claim, I can guide you through the process."
+               ],
+               "context": [
+                   ""
+               ]
+           },
+
+           {
+               "tag": "drunken driving",
+               "patterns": [
+                   "What are the legal penalties for reckless or drunk driving?"
+               ],
+               "responses": [
+                   "Drunk driving is a punishable offense under Section 185 of the Motor Vehicles Act. The fine is up to ₹10,000 and/or imprisonment for up to 6 months for the first offense. Repeat offenders can face a ₹15,000 fine and 2 years in jail."
+               ]
+           },
+
+           {
+               "tag": "rash driving",
+               "patterns": [
+                   "What happens if I am caught rash driving?"
+               ],
+               "responses": [
+                   "Under Section 184 of the Motor Vehicles Act, rash driving can lead to a fine of ₹1,000-₹5,000 and/or imprisonment for up to 6 months. In case of serious injury or death, the punishment is stricter, including cancellation of the driving license."
+               ]
+           },
+
+           {
+               "tag": "challans",
+               "patterns": [
+                   "How can I check and pay my pending traffic fines?"
+               ],
+               "responses": [
+                   "You can check and pay your pending challans online at https://echallan.parivahan.gov.in/ by entering your vehicle registration number. You can also pay the fine at designated traffic police offices."
+               ]
+           },
+
+           {
+               "tag": "driving without license",
+               "patterns": [
+                   "What happens if I drive without a license?"
+               ],
+               "responses": [
+                   "Driving without a valid license is punishable under Section 181 of the Motor Vehicles Act. The fine is ₹5,000 for the first offense. In some cases, repeat offenses can lead to vehicle seizure or disqualification from obtaining a license in the future."
+               ]
+           },
+
+           {
+               "tag": "insurance",
+               "patterns": [
+                   "Is car insurance mandatory in India?"
+               ],
+               "responses": [
+                   "Yes, as per the Motor Vehicles Act, third-party insurance is mandatory for all vehicles in India. Driving without insurance can result in a fine of ₹2,000 for the first offense and ₹4,000 for repeat offenses."
+               ]
+           },
+
+           {
+               "tag": "expired registration",
+               "patterns": [
+                   "Can I drive a vehicle with expired registration?"
+               ],
+               "responses": [
+                   "No, driving an unregistered or expired-registered vehicle is illegal under the Motor Vehicles Act. You may be fined up to ₹5,000 for the first offense and ₹10,000 for subsequent offenses. You should renew your registration at the RTO before expiry."
+               ]
+           },
+
+           {
+               "tag": "tax and registration",
+               "patterns": [
+                   "Do I need to pay road tax when moving my vehicle to another state?"
+               ],
+               "responses": [
+                   "Yes, if you plan to use your vehicle in another state for more than 12 months, you need to re-register it and pay the applicable road tax. You may also apply for a road tax refund from the previous state."
+               ]
+           },
+
+           {
+               "tag": "helmet and seatbelt",
+               "patterns": [
+                   "Is wearing a helmet compulsory for pillion riders?"
+               ],
+               "responses": [
+                   "Yes, as per the amended Motor Vehicles Act, wearing a helmet is mandatory for both the rider and the pillion passenger. Non-compliance can lead to a fine of ₹1,000 and suspension of the driving license."
+               ]
+           },
+
+           {
+               "tag": "illegal parking",
+               "patterns": [
+                   "What is the fine for illegal parking?"
+               ],
+               "responses": [
+                   "Illegal parking fines vary by state but generally range from ₹500 to ₹2,000. Your vehicle may also be towed, and you’ll have to pay additional towing charges."
+               ]
+           },
+
+           {
+               "tag": "overloading trucks",
+               "patterns": [
+                   "What is the penalty for overloading a truck?"
+               ],
+               "responses": [
+                   "Overloading commercial vehicles is a serious offense. The fine is ₹20,000 for overloading and ₹2,000 per extra ton. Repeated violations can lead to license suspension."
+               ]
+           },
+
+           {
+               "tag": "vehicle damage",
+               "patterns": [
+                   "What if the accident only causes property damage and no one is injured?"
+               ],
+               "responses": [
+                   "If an accident only results in property damage, the driver is still required to stop and exchange details with the affected party. In case of significant damage, the incident should be reported to the police. Compensation can be claimed through motor insurance policies, specifically under third-party insurance, which covers damages caused to another person’s vehicle or property. If the driver has comprehensive insurance, they can also claim coverage for their own vehicle’s repair costs. If a vehicle is uninsured or the owner refuses to pay for damages, legal proceedings can be initiated under the Motor Accident Claims Tribunal (MACT)."
+               ]
+           },
+
+           {
+               "tag": "legal requirements",
+               "patterns": [
+                   "What are the legal requirements for driving a vehicle in India?"
+               ],
+               "responses": [
+                   "In India, every driver must comply with the legal requirements as per the Motor Vehicles Act, 1988. A person must possess a valid driving license to operate a vehicle. Additionally, the vehicle should have a Registration Certificate (RC), Pollution Under Control (PUC) certificate, and valid insurance. It is mandatory to follow traffic rules, including wearing seat belts or helmets (for two-wheelers), obeying speed limits, and carrying necessary documents while driving. Non-compliance with these requirements can lead to fines and penalties under the Motor Vehicles (Amendment) Act, 2019."
+               ]
+           },
+
+           {
+               "tag": "mobile usage",
+               "patterns": [
+                   "Is it legal to use a mobile phone while driving?"
+               ],
+               "responses": [
+                   "Using a mobile phone while driving is considered a serious violation under Section 184 of the Motor Vehicles Act, 1988. If a driver is caught using a phone while driving, they can be fined ₹5,000 for the first offense and ₹10,000 for repeat offenses."
+               ]
+           },
+
+           {
+               "tag": "obstructing emergency vehicle",
+               "patterns": [
+                   "What is the penalty for not giving way to emergency vehicles like ambulances?"
+               ],
+               "responses": [
+                   "Failing to give way to emergency vehicles such as ambulances, fire trucks, or police vehicles is a punishable offense under Section 194E of the Motor Vehicles Act, 1988. If a driver deliberately obstructs an emergency vehicle, they can be fined ₹10,000."
+               ]
+           },
+
+           {
+               "tag": "modification",
+               "patterns": [
+                   "Can I modify my vehicle’s silencer or install fancy horns?"
+               ],
+               "responses": [
+                   "Modifying a vehicle’s silencer, horn, or exhaust system beyond the prescribed limits is illegal under Section 52 of the Motor Vehicles Act, 1988. Any modification that increases noise levels or pollutes the environment can lead to a fine of ₹5,000 for the first offense and ₹10,000 for repeat offenses. Additionally, under Rule 120 of the Central Motor Vehicle Rules, 1989, using pressure horns, multi-toned horns, or horns producing noise beyond the permissible limit is strictly prohibited. Such modifications can cause noise pollution and disturb the general public, which is why they are penalized under the law."
+               ]
+           },
+
+           {
+               "tag": "learner driver",
+               "patterns": [
+                   "Can a learner’s license holder drive alone?"
+               ],
+               "responses": [
+                   "No, a learner’s license holder is not allowed to drive alone. As per Section 7 of the Motor Vehicles Act, 1988, a learner driver must always be accompanied by a person holding a valid permanent driving license. Additionally, the vehicle must have a red “L” sign displayed prominently on both the front and rear. If a learner is caught driving alone, they may face a fine of ₹2,500 under Section 3 r/w Section 181 of the Act. This rule ensures safety by preventing inexperienced drivers from operating vehicles without supervision."
+               ]
+           },
+
+           {
+               "tag": "goods passenger",
+               "patterns": [
+                   "What are the rules for carrying passengers in goods vehicles?"
+               ],
+               "responses": [
+                   "Carrying passengers in a goods vehicle is strictly prohibited under Section 66 r/w Section 192A of the Motor Vehicles Act, 1988. Goods vehicles are meant for cargo transport, and unauthorized passenger transport can be dangerous. If a driver is caught carrying passengers in a commercial goods vehicle, they can face a fine of ₹5,000 for the first offense and ₹10,000 for subsequent violations. In case of repeated violations, the vehicle’s registration may be suspended. The rule is enforced to ensure road safety and prevent overloading, which can lead to accidents."
+               ]
+           },
+
+           {
+               "tag": "excess passenger",
+               "patterns": [
+                   "What is the penalty for carrying excess passengers in a private vehicle?"
+               ],
+               "responses": [
+                   "Overloading a private vehicle with passengers beyond its seating capacity is a violation under Section 194A of the Motor Vehicles Act, 1988. If a person is caught carrying extra passengers in a private car, they can be fined ₹1,000 per extra passenger. This rule is implemented to ensure passenger safety, as overloading can reduce vehicle control and increase accident risks. It is always advised to follow the seating capacity mentioned in the vehicle’s Registration Certificate (RC)."
+               ]
+           },
+
+           {
+               "tag": "honking in silence zones",
+               "patterns": [
+                   "Is honking in silence zones illegal?"
+               ],
+               "responses": [
+                   "Yes, honking in silence zones such as hospitals, schools, or government offices is illegal under Rule 21 of the Central Motor Vehicle Rules, 1989. Under Section 194F of the Motor Vehicles Act, 1988, a person caught honking unnecessarily in a silence zone can be fined ₹1,000 for the first offense and ₹2,000 for repeat offenses. Additionally, pressure horns or multi-toned horns are also banned as they cause noise pollution. Strict penalties have been introduced to ensure that sensitive areas remain peaceful and undisturbed."
+               ]
+           },
+
+           {
+               "tag": "no parking zone",
+               "patterns": [
+                   "What is the fine for parking in a no-parking zone?"
+               ],
+               "responses": [
+                   "Parking in a no-parking zone or obstructing traffic flow is an offense under Section 122 r/w Section 177 of the Motor Vehicles Act, 1988. If a vehicle is found parked in a restricted area, the driver may face a fine of ₹500 for the first offense and ₹1,500 for subsequent violations. In some cases, the vehicle may be towed away by authorities, and the owner will have to pay additional towing charges. To avoid such penalties, always park in designated parking areas and follow local traffic rules."
+               ]
+           },
+
+           {
+               "tag": "tinted glass",
+               "patterns": [
+                   "What is the penalty for using tinted glass on a vehicle?"
+               ],
+               "responses": [
+                   "Using tinted glass that does not comply with the prescribed visibility limits is illegal under Rule 100 of the Central Motor Vehicle Rules, 1989. As per the rule, the front and rear windshields must have a visibility of at least 70%, while side windows should have a visibility of at least 50%. If a person is caught using darker tints, they may face a fine of ₹1,000 for the first offense and ₹1,500 for repeat offenses. The vehicle may also be detained until the illegal tint is removed. These rules are enforced to ensure road safety and security."
+               ]
+           },
+
+           {
+               "tag": "lane discipline",
+               "patterns": [
+                   "What is the penalty for violating lane discipline in India?"
+               ],
+               "responses": [
+                   "Violating lane discipline is a traffic offense under Section 184 of the Motor Vehicles Act, 1988. Drivers must adhere to designated lanes and follow lane markings, especially on highways and expressways. If a person is caught changing lanes abruptly, overtaking from the wrong side, or obstructing the free flow of traffic, they may be fined ₹500 to ₹1,000. Repeated violations can result in higher fines and even suspension of the driver’s license. Lane discipline is crucial to maintaining smooth traffic flow and reducing accidents."
+               ]
+           },
+
+           {
+               "tag": "high beam",
+               "patterns": [
+                   "What are the rules for high-beam usage at night?"
+               ],
+               "responses": [
+                   "Using high-beam headlights improperly can be dangerous and is regulated under Rule 106 of the Central Motor Vehicle Rules, 1989. High beams should not be used in well-lit areas, city roads, or when approaching other vehicles. If a person is caught using high beams in prohibited areas, they may be fined ₹500 for the first offense and ₹1,500 for subsequent offenses under Section 177 of the Motor Vehicles Act, 1988. This rule is implemented to prevent glare-related accidents and improve road safety for all motorists."
+               ]
+           },
+
+           {
+               "tag": "jumping red light",
+               "patterns": [
+                   "What is the penalty for jumping a red light?"
+               ],
+               "responses": [
+                   "Jumping a red light is a serious offense under Section 177 of the Motor Vehicles Act, 1988. If a driver is caught violating a traffic signal, they may be fined ₹1,000. If the violation causes an accident, additional penalties under Section 184 (dangerous driving) may apply, leading to a fine of ₹5,000 and/or imprisonment of up to 1 year. Repeated offenses may also lead to suspension of the driver’s license. Traffic signals are designed to prevent collisions and ensure safe pedestrian movement."
+               ]
+           },
+
+           {
+               "tag": "sirens in private vehicles",
+               "patterns": [
+                   "What is the rule for using emergency lights and sirens on private vehicles?"
+               ],
+               "responses": [
+                   "Using emergency lights or sirens on private vehicles is strictly prohibited under Rule 108 of the Central Motor Vehicle Rules, 1989. Only emergency vehicles like ambulances, police cars, fire trucks, and certain government-authorized vehicles are allowed to use sirens and flashing lights. If a private vehicle is found using such devices illegally, the owner may face a fine of ₹1,000 for the first offense and ₹2,000 for repeat violations under Section 177 of the Motor Vehicles Act, 1988. Unauthorized use of sirens can create confusion on the road and obstruct emergency responders."
+               ]
+           },
+
+           {
+               "tag": "racing on road",
+               "patterns": [
+                   "What are the penalties for illegal racing on public roads?"
+               ],
+               "responses": [
+                   "Engaging in illegal racing or speed trials on public roads is a punishable offense under Section 189 of the Motor Vehicles Act, 1988. If caught, participants may face a fine of ₹5,000 and/or imprisonment of up to 3 months for the first offense. For repeat offenses, the fine increases to ₹10,000 and/or imprisonment of up to 1 year. Illegal racing endangers not only the racers but also other road users and pedestrians. Authorities strictly monitor and penalize such activities to ensure public safety."
+               ]
+           },
+
+           {
+               "tag": "overspeeding",
+               "patterns": [
+                   "What are the penalties for overspeeding in India?"
+               ],
+               "responses": [
+                   "Overspeeding is a serious traffic offense under Section 183 of the Motor Vehicles Act, 1988. If a driver exceeds the prescribed speed limit, they can be fined ₹1,000 to ₹2,000 for light motor vehicles and ₹2,000 to ₹4,000 for medium or heavy goods/passenger vehicles. In some cases, authorities may seize the vehicle or suspend the driver’s license for repeated offenses. Speed limits are enforced to prevent accidents and ensure road safety, especially in high-risk areas like school zones and highways."
+               ]
+           },
+
+           {
+               "tag": "high security registration plate",
+               "patterns": [
+                   "What is the rule for using high-security registration plates (HSRP)?"
+               ],
+               "responses": [
+                   "As per Rule 50 of the Central Motor Vehicle Rules, 1989, all vehicles registered after April 1, 2019, must have a High-Security Registration Plate (HSRP) with a permanent identification number and a tamper-proof design. If a vehicle is found without an HSRP, the owner may be fined ₹5,000 for the first offense and ₹10,000 for subsequent violations under Section 192 of the Motor Vehicles Act, 1988. HSRPs help prevent vehicle theft and ensure proper identification."
+               ]
+           },
+
+           {
+               "tag": "goods in private vehicle",
+               "patterns": [
+                   "What is the fine for carrying goods in a private vehicle?"
+               ],
+               "responses": [
+                   "Using a private vehicle (white number plate) for carrying commercial goods is prohibited under Section 66 of the Motor Vehicles Act, 1988. If caught, the driver may face a fine of ₹5,000 for the first offense and ₹10,000 for repeat offenses. The vehicle may also be seized by authorities. Goods transport must be done using a commercial vehicle (yellow number plate) with a valid permit and fitness certificate."
+               ]
+           },
+
+           {
+               "tag": "wrong side driving",
+               "patterns": [
+                   "What is the penalty for wrong-side driving?"
+               ],
+               "responses": [
+                   "Wrong-side driving is a dangerous traffic violation under Section 184 of the Motor Vehicles Act, 1988. If caught driving in the wrong direction, the driver may face a fine of ₹5,000 and license suspension for three months. In some cases, repeated violations may lead to imprisonment of up to six months. Wrong-side driving causes confusion and increases the risk of head-on collisions, making it one of the most strictly monitored offenses."
+               ]
+           },
+
+           {
+               "tag": "no vehicle documents",
+               "patterns": [
+                   "What is the penalty for not carrying valid vehicle documents?"
+               ],
+               "responses": [
+                   "According to Section 130 of the Motor Vehicles Act, 1988, every driver must carry their driving license, vehicle registration certificate (RC), insurance certificate, and Pollution Under Control (PUC) certificate while driving. If a person is caught without these documents, they may face a fine of ₹500 for the first offense and ₹1,000 for subsequent offenses under Section 177. However, digital copies stored in the DigiLocker or mParivahan app are legally valid and can be presented to traffic authorities instead of physical copies."
+               ]
+           },
+
+           {
+               "tag": "cracked windshield",
+               "patterns": [
+                   "Can I drive a vehicle with a cracked windshield?"
+               ],
+               "responses": [
+                   "Driving a vehicle with a cracked or broken windshield is unsafe and can attract a penalty under Section 190 of the Motor Vehicles Act, 1988. A cracked windshield can obstruct visibility and increase the risk of accidents. If caught, the driver may be fined ₹1,000 for light motor vehicles and ₹2,000 for heavy motor vehicles. Additionally, if the vehicle is deemed unfit for road use, it may be impounded until repairs are made."
+               ]
+           },
+
+           {
+               "tag": "broken headlights or indicators",
+               "patterns": [
+                   "Is it illegal to drive a vehicle with defective or broken headlights and indicators?"
+               ],
+               "responses": [
+                   "Yes, driving a vehicle with defective headlights, tail lights, indicators, or brake lights is a violation under Section 177 of the Motor Vehicles Act, 1988. If a driver is caught operating a vehicle with faulty lights, they may be fined ₹500 for the first offense and ₹1,500 for subsequent violations. Properly functioning lights are crucial for visibility and communication with other road users, especially at night or during bad weather conditions."
+               ]
+           },
+
+           {
+               "tag": "underage driving",
+               "patterns": [
+                   "What happens if I let an underage person drive my vehicle?"
+               ],
+               "responses": [
+                   "Allowing a minor (under 18 years) to drive a motor vehicle is a serious offense under Section 199A of the Motor Vehicles Act, 2019. If a minor is caught driving, the vehicle owner or guardian will be held responsible and may face a fine of ₹25,000, one-year imprisonment and vehicle registration cancellation for one year."
+               ]
+           },
+
+           {
+               "tag": "excessive smoke",
+               "patterns": [
+                   "What is the fine for driving a vehicle emitting excessive smoke?"
+               ],
+               "responses": [
+                   "Vehicles that emit excessive smoke or fail to meet emission standards violate Section 190(2) of the Motor Vehicles Act, 1988. If caught, the driver may be fined ₹1,000 for the first offense and ₹2,000 for repeat offenses. Additionally, the vehicle may be seized or de-registered until necessary repairs are made. Regular maintenance and obtaining a valid Pollution Under Control (PUC) certificate are essential to ensure compliance with emission norms."
+               ]
+           },
+
+           {
+               "tag": "earphone or headphone on bike",
+               "patterns": [
+                   "What happens if I am caught riding a bike with earphones or headphones on?"
+               ],
+               "responses": [
+                   "Using earphones, headphones, or any audio device while riding a two-wheeler is considered dangerous driving under Section 184 of the Motor Vehicles Act, 1988. If a rider is caught with earphones while riding, they may face a fine of ₹1,000 for the first offense and ₹10,000 for repeat offenses. Using such devices reduces awareness of surrounding traffic, increasing the risk of accidents. To ensure safety, riders should always keep both ears free while riding."
+               ]
+           },
+
+           {
+               "tag": "no rearview mirror",
+               "patterns": [
+                   "Can I drive a car without a rearview mirror?"
+               ],
+               "responses": [
+                   "Driving a vehicle without a rearview mirror (side mirrors or center mirror) is a violation under Rule 125 of the Central Motor Vehicle Rules, 1989. If a driver is found operating a car or bike without rearview mirrors, they may face a fine of ₹500 for the first offense and ₹1,500 for repeat violations under Section 177 of the Motor Vehicles Act, 1988. Rearview mirrors are essential for safe driving as they help in monitoring traffic conditions behind the vehicle."
+               ]
+           },
+
+           {
+               "tag": "international driving permit",
+               "patterns": [
+                   "Can I drive with an international driving permit (IDP) in India?"
+               ],
+               "responses": [
+                   "Foreign nationals and Indians returning from abroad can drive in India using an International Driving Permit (IDP). However, the IDP must be valid and issued by the home country. Additionally, the driver must carry their original passport and visa while driving. If caught driving without a valid IDP, the person may be fined ₹5,000 under Section 180 of the Motor Vehicles Act, 1988. The IDP is usually valid for one year, after which the driver must obtain an Indian driving license."
+               ]
+           },
+
+           {
+               "tag": "no number plates",
+               "patterns": [
+                   "Is it legal to drive a vehicle without front and rear number plates?"
+               ],
+               "responses": [
+                   "Driving a vehicle without both front and rear number plates is illegal under Rule 50 of the Central Motor Vehicles Rules, 1989. If caught, the vehicle owner may be fined ₹5,000 under Section 192 of the Motor Vehicles Act, 1988. If a vehicle is found using a fake or altered number plate, stricter penalties apply, including vehicle impoundment and possible imprisonment. Proper number plates help authorities track vehicles and ensure accountability in case of violations."
+               ]
+           },
+
+           {
+               "tag": "pets in car",
+               "patterns": [
+                   "Can I carry my pet in my private car?"
+               ],
+               "responses": [
+                   "Carrying a pet in a private vehicle is legal in India. However, the pet must be properly restrained for safety reasons. If an animal is found causing distractions to the driver, the driver may be fined ₹1,000 under Section 184 of the Motor Vehicles Act, 1988 for negligent driving. It is recommended to use pet carriers or seat restraints to ensure safe transportation of pets."
+               ]
+           },
+
+           {
+               "tag": "broken number plate",
+               "patterns": [
+                   "Can I drive with a broken number plate?"
+               ],
+               "responses": [
+                   "Driving with a broken, tampered, or illegible number plate is a violation under Rule 50 of the Central Motor Vehicles Rules, 1989. If caught, the driver may be fined ₹500 for the first offense and ₹1,500 for repeat violations under Section 190(1) of the Motor Vehicles Act, 1988. Vehicles must have clear and legally compliant number plates for identification and security purposes."
+               ]
+           },
+
+
+           {
+               "tag": "legal advice",
+               "patterns": [
+                   "Can you provide legal advice?"
+               ],
+               "responses": [
+                   "I can give you general legal information and explain laws or procedures, but I’m not a licensed attorney — for specific advice about your case, you should consult a qualified lawyer."
+               ]
+           },
+           {
+               "tag": "Find lawyer",
+               "patterns": [
+                   "How can I find a lawyer near me?"
+               ],
+               "responses": [
+                   "You can contact your local bar association or use verified online directories like Avvo, FindLaw, or Legal Aid services to locate licensed attorneys in your area."
+               ]
+           },
+           {
+               "tag": "Contract Law",
+               "patterns": [
+                   "What makes a contract legally binding?"
+               ],
+               "responses": [
+                   "A valid contract usually requires an offer, acceptance, consideration (something of value exchanged), mutual consent, and lawful purpose."
+               ]
+           },
+           {
+               "tag": "signed contract",
+               "patterns": [
+                   "Can I cancel a signed contract?"
+               ],
+               "responses": [
+                   "It depends on the contract terms and your jurisdiction. Some contracts have a “cooling-off” period allowing cancellation within a few days, while others require mutual agreement or proof of breach."
+               ]
+           },
+           {
+               "tag": "Employment Law",
+               "patterns": [
+                   "Can my employer fire me without notice?"
+
+               ],
+               "responses": [
+                   "In many places, “at-will” employment allows employers to terminate employees without notice unless it’s for a discriminatory or retaliatory reason. However, written contracts or union agreements may provide protections."
+               ]
+           },
+           {
+               "tag": "workplace harassment",
+               "patterns": [
+                   "What should I do if I experience workplace harassment?"
+               ],
+               "responses": [
+                   "Document the incidents, report them to HR or management, and if the issue continues, you can file a complaint with your country’s labor or human rights authority."
+               ]
+           },
+           {
+               "tag": "divorce",
+               "patterns": [
+                   "How is child custody determined in a divorce?"
+               ],
+               "responses": [
+                   "Courts generally decide custody based on the best interests of the child — factors include each parent’s ability to care for the child, the child’s wishes (if old enough), and stability of the home environment."
+               ]
+           },
+           {
+               "tag": "Family Law",
+               "patterns": [
+                   "Do I need a lawyer to file for divorce?"
+               ],
+               "responses": [
+                   "Not always. Some jurisdictions allow self-representation using official forms, but if there are disputes over property, custody, or support, it’s wise to get legal help."
+               ]
+           },
+           {
+               "tag": "Consumer law",
+               "patterns": [
+                   "What can I do if a business refuses to refund me for a defective product?"
+               ],
+               "responses": [
+                   "You can first contact the seller in writing, then escalate to a consumer protection agency or file a small claims court action if the issue isn’t resolved."
+               ]
+           },
+           {
+               "tag": "Property law",
+               "patterns": [
+                   "Can my landlord evict me without a court order?"
+               ],
+               "responses": [
+                   "Usually no — landlords must follow formal eviction procedures, which include providing notice and obtaining a court order before removing a tenant."
+               ]
+           },
+           {
+               "tag": "Criminal Law",
+               "patterns": [
+                   "What should I do if I’m arrested?"
+               ],
+               "responses": [
+                   "You have the right to remain silent and to ask for a lawyer. Do not answer questions without legal counsel present."
+               ]
+           },
+
+           {
+               "tag": "police search without warrant",
+               "patterns": [
+                   "Can police search my car without a warrant?"
+               ],
+               "responses": [
+                   "Police generally need probable cause or your consent to search your vehicle, though laws vary depending on your jurisdiction."
+               ]
+           },
+           {
+               "tag": "Legal Procedures",
+               "patterns": [
+                   "How do I file a small claims case?"
+               ],
+               "responses": [
+                   "Visit your local court’s website or office to get the proper forms, pay the filing fee, and ensure you’re within the monetary limits allowed for small claims."
+               ]
+           },
+           {
+               "tag": "Legal formalities",
+               "patterns": [
+                   "What happens if I miss a court date?"
+               ],
+               "responses": [
+                   "Missing a court date can lead to fines, a warrant, or dismissal of your case. Contact the court immediately to explain your situation and reschedule if possible."
+               ]
+           },
+           {
+               "tag": "Immigration Law",
+               "patterns": [
+                   "How can I check the status of my visa application?"
+               ],
+               "responses": [
+                   "You can track your visa status on the immigration department’s official website using your application or receipt number."
+               ]
+           },
+           {
+               "tag": "Employment Law",
+               "patterns": [
+                   "Can an employee be terminated without notice?"
+               ],
+               "responses": [
+                   "Generally, no. Termination without notice is only permissible in cases of serious misconduct or where the employment contract allows it."
+               ]
+           }
+
+
+
+
+
+
+
+
+
+
+]}

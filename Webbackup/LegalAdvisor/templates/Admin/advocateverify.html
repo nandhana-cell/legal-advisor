@@ -1,0 +1,35 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+</form>
+<table width="748" border="1">
+  <tr>
+    <th scope="row">sl.no</th>
+    <td>name</td>
+    <td>email</td>
+    <td>phone</td>
+    <td>qualification</td>
+    <td>experience</td>
+    <td>actions</td>
+  </tr>
+    {% for i in data %}
+  <tr>
+    <td>{{ forloop.counter }}</td></th>
+    <td>{{ i.name }}</td>
+    <td>{{ i.email }}</td>
+    <td>{{ i.phone }}</td>
+    <td>{{ i.qualification }}</td>
+    <td>{{ i.experience }}</td>
+    <td><p><a href="/accept_advocate/{{ i.id }}">accept</a></p>
+    <p><a href="/reject_advocate/{{ i.id }}">reject</a></p></td>
+  </tr>
+    {% endfor %}
+</table>
+</body>
+</html>
